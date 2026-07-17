@@ -58,6 +58,9 @@ verifier clean prospects.csv -o cleaned.csv --column "Email Address"
 The email column is auto-detected (any header containing "email"); override it
 with `--column`. Exit code of `check` is non-zero for `invalid`/`risky`.
 
+**New here?** Step-by-step instructions for running it yourself (local free route
+and VPS route) are in [`docs/RUNBOOK.md`](docs/RUNBOOK.md).
+
 Use as a library:
 
 ```python
